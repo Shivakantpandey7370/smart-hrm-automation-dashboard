@@ -1,5 +1,7 @@
 # OrangeHRM Automation Dashboard
 
+[![HRM Automation CI](https://github.com/Shivakantpandey7370/smart-hrm-automation-dashboard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Shivakantpandey7370/smart-hrm-automation-dashboard/actions/workflows/ci.yml)
+
 ## 1. Project Overview
 
 A Python-based web automation application that automates
